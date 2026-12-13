@@ -1,0 +1,4 @@
+name: shop-app
+runtime: yaml
+outputs:
+  url: https://${pulumi.stack}.shop.example.com
