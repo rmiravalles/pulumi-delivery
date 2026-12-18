@@ -1,7 +1,10 @@
 import pulumi_delivery as delivery
 
 repo = delivery.GitHubSource(
-    "repo", repository="rmiravalles/pulumi-delivery", branch="main", trigger=True
+    "repo",
+    repository="rmiravalles/pulumi-delivery",
+    branch="main",
+    trigger=True
 )
 
 pipeline = delivery.Pipeline("shop")
